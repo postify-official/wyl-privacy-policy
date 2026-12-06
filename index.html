@@ -80,11 +80,11 @@
       <div class="grid">
         <div class="tile"><span class="ic">📍</span><b>Location only while the app is open</b><small>No background tracking.</small></div>
         <div class="tile"><span class="ic">💳</span><b>We never see your card number</b><small>Cards are handled by Stripe.</small></div>
-        <div class="tile"><span class="ic">🚫</span><b>No ads, no data sales</b><small>Usage and crash data is optional and off until you allow it.</small></div>
+        <div class="tile"><span class="ic">🚫</span><b>No ads, no data sales</b><small>Usage and crash data is anonymous and never linked to your name.</small></div>
         <div class="tile"><span class="ic">🗑️</span><b>Delete in the app</b><small>Profile → Delete account.</small></div>
       </div>
       <section class="card">
-        <p><b>In plain English:</b> to book a ride we need your name, phone number and email, the pickup and drop-off places you choose, and your card through Stripe. Your driver sees your name, phone number and the trip places for that ride. We store your data with Google Firebase, send you ride notifications through Firebase Cloud Messaging, and use Google Maps, Stripe and two public map services to search addresses and draw routes. Only if you allow it, we also collect anonymous usage statistics and crash reports to fix problems. We do not sell data and do not show ads. You can delete your account in the app at any time.</p>
+        <p><b>In plain English:</b> to book a ride we need your name, phone number and email, the pickup and drop-off places you choose, and your card through Stripe. Your driver sees your name, phone number and the trip places for that ride. We store your data with Google Firebase, send you ride notifications through Firebase Cloud Messaging, and use Google Maps, Stripe and two public map services to search addresses and draw routes. We also collect anonymous usage statistics and crash reports, which are not linked to your name or account, to keep the app stable and improve it. We do not sell data and do not show ads. You can delete your account in the app at any time.</p>
       </section>
 
       <section class="card" id="s1">
@@ -138,8 +138,8 @@
             <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span> <span class="tag t-3p">Google (Firebase Cloud Messaging)</span></td>
           </tr>
           <tr>
-            <td data-label="Category">Usage and crash data (optional)</td>
-            <td data-label="What we collect"><b>Only if you turn on “Help improve WYL” in the app.</b> Which screens and features are used, crash reports and diagnostics, device model, Android version, app version, and a random app-instance ID. We do not send your name, phone number, email or account ID, and advertising-ID collection is switched off.</td>
+            <td data-label="Category">Usage and crash data</td>
+            <td data-label="What we collect">Collected automatically while you use the app. Which screens and features are used, crash reports and diagnostics, device model, Android version, app version, and a random app-instance ID. We do not send your name, phone number, email or account ID, and advertising-ID collection is switched off.</td>
             <td data-label="Where it is held"><span class="tag t-3p">Google (Firebase Analytics and Crashlytics)</span></td>
           </tr>
           <tr>
@@ -149,7 +149,7 @@
           </tr>
           <tr>
             <td data-label="Category">Settings</td>
-            <td data-label="What we collect">Your language, light/dark theme choice and your choice about usage and crash data.</td>
+            <td data-label="What we collect">Your language and light/dark theme choice.</td>
             <td data-label="Where it is held"><span class="tag t-dev">On device</span></td>
           </tr>
           <tr>
@@ -171,7 +171,7 @@
           <tr><td data-label="Purpose">Take payment, tips, refunds; prevent fraud and misuse; keep accounts</td><td data-label="Data">Payment data, trips</td><td data-label="Legal basis (GDPR)">Contract; legal obligation; legitimate interest</td></tr>
           <tr><td data-label="Purpose">Trip chat</td><td data-label="Data">Messages, voice notes</td><td data-label="Legal basis (GDPR)">Contract; legitimate interest</td></tr>
           <tr><td data-label="Purpose">Safety, disputes, support and security</td><td data-label="Data">Trip data, logs</td><td data-label="Legal basis (GDPR)">Legitimate interest; legal obligation</td></tr>
-          <tr><td data-label="Purpose">Understand how the app is used and fix crashes</td><td data-label="Data">Usage and crash data</td><td data-label="Legal basis (GDPR)">Consent (off until you turn it on; you can turn it off at any time)</td></tr>
+          <tr><td data-label="Purpose">Understand how the app is used and fix crashes</td><td data-label="Data">Usage and crash data</td><td data-label="Legal basis (GDPR)">Legitimate interest (keeping the app stable and improving it); you may object, see section 12</td></tr>
           <tr><td data-label="Purpose">Use of device location, microphone, photos and notifications</td><td data-label="Data">Device permissions</td><td data-label="Legal basis (GDPR)">Consent (you can withdraw it in your phone settings)</td></tr>
         </table>
         <p><b>Automatic matching.</b> Your request is offered automatically to eligible, free drivers who are online and within <b>15 km</b> of your pickup, nearest first. A driver may accept or decline. This decides who receives your request and has no legal effect on you. A person can review any decision on request.</p>
@@ -189,7 +189,7 @@
         </ul>
         <div class="svc">
           <div><b>Google Firebase</b><small>Authentication (including SMS codes), Firestore database, file storage, Cloud Functions (Belgium) and Cloud Messaging (push notifications).</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
-          <div><b>Firebase Analytics and Crashlytics</b><small>Only if you turn on “Help improve WYL”: usage statistics, crash reports and diagnostics, without your name, phone, email or account ID.</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
+          <div><b>Firebase Analytics and Crashlytics</b><small>Usage statistics, crash reports and diagnostics, without your name, phone, email or account ID.</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Google Maps Platform</b><small>The map, place search (the text you type and a random search-session ID) and route calculation (start and end coordinates).</small><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Stripe</b><small>Saving your card, authorising and taking payment, tips and refunds.</small><a href="https://stripe.com/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Kartverket / Geonorge</b><small>Norwegian address and place-name search. The text you type is sent; no name or other data.</small><a href="https://www.geonorge.no" target="_blank" rel="noopener">Website →</a></div>
@@ -246,7 +246,7 @@
           <tr><td data-label="Data">Saved cards (at Stripe)</td><td data-label="Kept for">Until you remove them or delete your account</td></tr>
           <tr><td data-label="Data">Chat and voice messages</td><td data-label="Kept for">Messages you sent are deleted with your account. We also delete a chat on request, or earlier if it is no longer needed for a complaint or investigation.</td></tr>
           <tr><td data-label="Data">Push token</td><td data-label="Kept for">Until you sign out of the app or delete your account</td></tr>
-          <tr><td data-label="Data">Usage and crash data (if you allowed it)</td><td data-label="Kept for">Usage statistics up to 14 months; crash reports up to 90 days. This data is not linked to your name or account ID.</td></tr>
+          <tr><td data-label="Data">Usage and crash data</td><td data-label="Kept for">Usage statistics up to 14 months; crash reports up to 90 days. This data is not linked to your name or account ID.</td></tr>
           <tr><td data-label="Data">Settings on your phone</td><td data-label="Kept for">Until you uninstall the app</td></tr>
           <tr><td data-label="Data">Deletion record (no personal data)</td><td data-label="Kept for">Kept as proof of deletion</td></tr>
         </table>
@@ -267,7 +267,7 @@
 
       <section class="card" id="s12">
         <h2><span class="n">12</span>Your rights</h2>
-        <p>Under the GDPR you may ask us to <b>access</b>, <b>correct</b>, <b>delete</b> or <b>export</b> your data, <b>restrict</b> or <b>object</b> to processing, and <b>withdraw consent</b> at any time. You can turn off usage and crash data in the app at any time (Profile → Help improve WYL). Email <a href="mailto:framride1@gmail.com">framride1@gmail.com</a>. We may need to confirm your identity, we answer within one month and the service is free. Some records must be kept by law. You may complain to <a href="https://www.datatilsynet.no">Datatilsynet</a> or your local data-protection authority.</p>
+        <p>Under the GDPR you may ask us to <b>access</b>, <b>correct</b>, <b>delete</b> or <b>export</b> your data, <b>restrict</b> or <b>object</b> to processing, and <b>withdraw consent</b> at any time. You may also object to the processing of usage and crash data. Email <a href="mailto:framride1@gmail.com">framride1@gmail.com</a>. We may need to confirm your identity, we answer within one month and the service is free. Some records must be kept by law. You may complain to <a href="https://www.datatilsynet.no">Datatilsynet</a> or your local data-protection authority.</p>
       </section>
 
       <section class="card" id="s13">
