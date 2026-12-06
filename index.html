@@ -71,7 +71,7 @@
       <div class="badge"><i>W</i>WYL</div>
       <h1>Privacy Policy</h1>
       <p>How the WYL passenger app collects, uses, shares and protects your data when you book rides, and the choices you have.</p>
-      <div class="meta"><span>Android app</span><span>Effective 5 December 2026</span><span>Last updated 5 December 2026</span><span>GDPR / Norway</span></div>
+      <div class="meta"><span>Android app</span><span>Effective 6 December 2026</span><span>Last updated 6 December 2026</span><span>GDPR / Norway</span></div>
     </header>
     <nav class="nav">
       <div><a href="#s1">Who we are</a><a href="#s2">Data we collect</a><a href="#s3">How we use your data</a><a href="#s4">Who we share data with</a><a href="#s5">Drivers and fleets</a><a href="#s6">Payments</a><a href="#s7">App permissions</a><a href="#s8">Your location</a><a href="#s9">International transfers</a><a href="#s10">How long we keep data</a><a href="#s11">Security</a><a href="#s12">Your rights</a><a href="#s13">Delete your account</a><a href="#s14">Children</a><a href="#s15">Changes</a><a href="#s16">Contact us</a></div>
@@ -80,11 +80,11 @@
       <div class="grid">
         <div class="tile"><span class="ic">📍</span><b>Location only while the app is open</b><small>No background tracking.</small></div>
         <div class="tile"><span class="ic">💳</span><b>We never see your card number</b><small>Cards are handled by Stripe.</small></div>
-        <div class="tile"><span class="ic">🚫</span><b>No ads, no data sales</b><small>No advertising or analytics SDKs.</small></div>
+        <div class="tile"><span class="ic">🚫</span><b>No ads, no data sales</b><small>Usage and crash data is optional and off until you allow it.</small></div>
         <div class="tile"><span class="ic">🗑️</span><b>Delete in the app</b><small>Profile → Delete account.</small></div>
       </div>
       <section class="card">
-        <p><b>In plain English:</b> to book a ride we need your name, phone number and email, the pickup and drop-off places you choose, and your card through Stripe. Your driver sees your name, phone number and the trip places for that ride. We store your data with Google Firebase and use Google Maps, Stripe and two public map services to search addresses and draw routes. We do not sell data and do not show ads. You can delete your account in the app at any time.</p>
+        <p><b>In plain English:</b> to book a ride we need your name, phone number and email, the pickup and drop-off places you choose, and your card through Stripe. Your driver sees your name, phone number and the trip places for that ride. We store your data with Google Firebase, send you ride notifications through Firebase Cloud Messaging, and use Google Maps, Stripe and two public map services to search addresses and draw routes. Only if you allow it, we also collect anonymous usage statistics and crash reports to fix problems. We do not sell data and do not show ads. You can delete your account in the app at any time.</p>
       </section>
 
       <section class="card" id="s1">
@@ -133,13 +133,23 @@
             <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
           </tr>
           <tr>
+            <td data-label="Category">Push notifications</td>
+            <td data-label="What we collect">A device push token, so we can tell you when a driver accepts, arrives or finishes your ride. It is linked to your account ID.</td>
+            <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span> <span class="tag t-3p">Google (Firebase Cloud Messaging)</span></td>
+          </tr>
+          <tr>
+            <td data-label="Category">Usage and crash data (optional)</td>
+            <td data-label="What we collect"><b>Only if you turn on “Help improve WYL” in the app.</b> Which screens and features are used, crash reports and diagnostics, device model, Android version, app version, and a random app-instance ID. We do not send your name, phone number, email or account ID, and advertising-ID collection is switched off.</td>
+            <td data-label="Where it is held"><span class="tag t-3p">Google (Firebase Analytics and Crashlytics)</span></td>
+          </tr>
+          <tr>
             <td data-label="Category">Technical data</td>
             <td data-label="What we collect">Sign-in and security logs and short server logs of actions on your account, used to run and protect the service.</td>
             <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
           </tr>
           <tr>
             <td data-label="Category">Settings</td>
-            <td data-label="What we collect">Your language and light/dark theme choice.</td>
+            <td data-label="What we collect">Your language, light/dark theme choice and your choice about usage and crash data.</td>
             <td data-label="Where it is held"><span class="tag t-dev">On device</span></td>
           </tr>
           <tr>
@@ -148,7 +158,7 @@
             <td data-label="Where it is held"><span class="tag t-cloud">Our cloud (Google Firebase)</span></td>
           </tr>
         </table>
-        <div class="note"><b>What we do not use:</b> advertising, advertising IDs, analytics or crash-reporting SDKs, or data sales. We do not collect your contacts, photo library, or your location in the background.</div>
+        <div class="note"><b>What we do not use:</b> advertising, advertising IDs, or data sales. We do not collect your contacts, photo library, or your location in the background.</div>
       </section>
 
       <section class="card" id="s3">
@@ -157,10 +167,12 @@
           <tr><th>Purpose</th><th>Data</th><th>Legal basis (GDPR)</th></tr>
           <tr><td data-label="Purpose">Create and secure your account; verify your phone</td><td data-label="Data">Account, phone</td><td data-label="Legal basis (GDPR)">Contract</td></tr>
           <tr><td data-label="Purpose">Request rides, find and show drivers, calculate the fare, run the trip</td><td data-label="Data">Trip data, location</td><td data-label="Legal basis (GDPR)">Contract</td></tr>
+          <tr><td data-label="Purpose">Send ride status notifications</td><td data-label="Data">Push token, trip status</td><td data-label="Legal basis (GDPR)">Contract</td></tr>
           <tr><td data-label="Purpose">Take payment, tips, refunds; prevent fraud and misuse; keep accounts</td><td data-label="Data">Payment data, trips</td><td data-label="Legal basis (GDPR)">Contract; legal obligation; legitimate interest</td></tr>
           <tr><td data-label="Purpose">Trip chat</td><td data-label="Data">Messages, voice notes</td><td data-label="Legal basis (GDPR)">Contract; legitimate interest</td></tr>
           <tr><td data-label="Purpose">Safety, disputes, support and security</td><td data-label="Data">Trip data, logs</td><td data-label="Legal basis (GDPR)">Legitimate interest; legal obligation</td></tr>
-          <tr><td data-label="Purpose">Use of device location, microphone and photos</td><td data-label="Data">Device permissions</td><td data-label="Legal basis (GDPR)">Consent (you can withdraw it in your phone settings)</td></tr>
+          <tr><td data-label="Purpose">Understand how the app is used and fix crashes</td><td data-label="Data">Usage and crash data</td><td data-label="Legal basis (GDPR)">Consent (off until you turn it on; you can turn it off at any time)</td></tr>
+          <tr><td data-label="Purpose">Use of device location, microphone, photos and notifications</td><td data-label="Data">Device permissions</td><td data-label="Legal basis (GDPR)">Consent (you can withdraw it in your phone settings)</td></tr>
         </table>
         <p><b>Automatic matching.</b> Your request is offered automatically to eligible, free drivers who are online and within <b>15 km</b> of your pickup, nearest first. A driver may accept or decline. This decides who receives your request and has no legal effect on you. A person can review any decision on request.</p>
       </section>
@@ -176,7 +188,8 @@
           <li><b>A successor</b> if the business is sold or merged, under this policy.</li>
         </ul>
         <div class="svc">
-          <div><b>Google Firebase</b><small>Authentication (including SMS codes and app-integrity checks), Firestore database, file storage, Cloud Functions (Belgium).</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
+          <div><b>Google Firebase</b><small>Authentication (including SMS codes), Firestore database, file storage, Cloud Functions (Belgium) and Cloud Messaging (push notifications).</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
+          <div><b>Firebase Analytics and Crashlytics</b><small>Only if you turn on “Help improve WYL”: usage statistics, crash reports and diagnostics, without your name, phone, email or account ID.</small><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Google Maps Platform</b><small>The map, place search (the text you type and a random search-session ID) and route calculation (start and end coordinates).</small><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Stripe</b><small>Saving your card, authorising and taking payment, tips and refunds.</small><a href="https://stripe.com/privacy" target="_blank" rel="noopener">Privacy →</a></div>
           <div><b>Kartverket / Geonorge</b><small>Norwegian address and place-name search. The text you type is sent; no name or other data.</small><a href="https://www.geonorge.no" target="_blank" rel="noopener">Website →</a></div>
@@ -200,8 +213,9 @@
       <section class="card" id="s7">
         <h2><span class="n">7</span>App permissions</h2>
         <ul>
-          <li><b>Location (precise and approximate):</b> to set your pickup point, show you on the map and find drivers near you. Used only while the app is open.</li>
-          <li><b>Microphone:</b> only to record a voice note when you press record.</li>
+          <li><b>Location (precise and approximate):</b> to set your pickup point, show you on the map and find drivers near you. Used only while the app is open. The app explains this before Android asks you.</li>
+          <li><b>Microphone:</b> only to record a voice note when you press record. The app explains this before Android asks you.</li>
+          <li><b>Notifications:</b> to tell you about your ride (driver accepted, arrived, trip finished).</li>
           <li><b>Photos / camera:</b> only if you choose a profile photo. The app uses your phone’s photo picker and receives only the picture you select.</li>
           <li><b>Internet:</b> to talk to our servers and providers.</li>
         </ul>
@@ -231,6 +245,8 @@
           <tr><td data-label="Data">Ride, payment and tip records</td><td data-label="Kept for">The period required by accounting, tax and taxi-regulation law (for example five years under Norwegian bookkeeping rules), then deleted. After you delete your account your name, phone number, ride PIN, route and pickup and drop-off places are removed from them; they keep only account IDs, amounts and dates.</td></tr>
           <tr><td data-label="Data">Saved cards (at Stripe)</td><td data-label="Kept for">Until you remove them or delete your account</td></tr>
           <tr><td data-label="Data">Chat and voice messages</td><td data-label="Kept for">Messages you sent are deleted with your account. We also delete a chat on request, or earlier if it is no longer needed for a complaint or investigation.</td></tr>
+          <tr><td data-label="Data">Push token</td><td data-label="Kept for">Until you sign out of the app or delete your account</td></tr>
+          <tr><td data-label="Data">Usage and crash data (if you allowed it)</td><td data-label="Kept for">Usage statistics up to 14 months; crash reports up to 90 days. This data is not linked to your name or account ID.</td></tr>
           <tr><td data-label="Data">Settings on your phone</td><td data-label="Kept for">Until you uninstall the app</td></tr>
           <tr><td data-label="Data">Deletion record (no personal data)</td><td data-label="Kept for">Kept as proof of deletion</td></tr>
         </table>
@@ -251,14 +267,14 @@
 
       <section class="card" id="s12">
         <h2><span class="n">12</span>Your rights</h2>
-        <p>Under the GDPR you may ask us to <b>access</b>, <b>correct</b>, <b>delete</b> or <b>export</b> your data, <b>restrict</b> or <b>object</b> to processing, and <b>withdraw consent</b> at any time. Email <a href="mailto:framride1@gmail.com">framride1@gmail.com</a>. We may need to confirm your identity, we answer within one month and the service is free. Some records must be kept by law. You may complain to <a href="https://www.datatilsynet.no">Datatilsynet</a> or your local data-protection authority.</p>
+        <p>Under the GDPR you may ask us to <b>access</b>, <b>correct</b>, <b>delete</b> or <b>export</b> your data, <b>restrict</b> or <b>object</b> to processing, and <b>withdraw consent</b> at any time. You can turn off usage and crash data in the app at any time (Profile → Help improve WYL). Email <a href="mailto:framride1@gmail.com">framride1@gmail.com</a>. We may need to confirm your identity, we answer within one month and the service is free. Some records must be kept by law. You may complain to <a href="https://www.datatilsynet.no">Datatilsynet</a> or your local data-protection authority.</p>
       </section>
 
       <section class="card" id="s13">
         <h2><span class="n">13</span>Delete your account</h2>
-        <p>In the app go to <b>Profile → Delete account</b>, enter your password and confirm. Or email us; see our <a href="https://postify-official.github.io/wyl-passenger-account-deletion/" target="_blank" rel="noopener">account deletion page</a>.</p>
-        <p><b>Deleted:</b> your profile, name, phone number, email, date of birth, saved places, profile photo, the messages you sent, your saved cards (the Stripe customer), and your sign-in account.</p>
-        <p><b>Kept:</b> ride, payment and tip records the law requires us to keep, with your name, phone number, ride PIN, route and trip places removed, plus the anonymous deletion record. Stripe may keep its own records under its legal duties.</p>
+        <p>In the app go to <b>Profile → Delete account</b>, enter your password and confirm. If you cannot sign in, use our <a href="https://postify-official.github.io/Wyl_delete_account/" target="_blank" rel="noopener">account deletion page</a> or email us.</p>
+        <p><b>Deleted:</b> your profile, name, phone number, email, date of birth, saved places, profile photo, push token, the messages you sent, your saved cards (the Stripe customer), and your sign-in account.</p>
+        <p><b>Kept:</b> ride, payment and tip records the law requires us to keep, with your name, phone number, ride PIN, route and trip places removed, plus the anonymous deletion record. Stripe may keep its own records under its legal duties. Usage and crash data is not linked to you and expires automatically.</p>
         <p><b>Not possible while:</b> a ride is running or a ride is still unpaid. If the same login is also used in the WYL Driver app, only the passenger data is deleted and the login stays.</p>
       </section>
 
@@ -269,7 +285,7 @@
 
       <section class="card" id="s15">
         <h2><span class="n">15</span>Changes to this policy</h2>
-        <p>We update this page when our practices change and show the date at the top. For material changes, such as adding a new service provider or a new way your data is shared, we also tell you in the app before the change starts. The current version is always at <a href="https://postify-official.github.io/wyl-passenger-privacy-policy/" target="_blank" rel="noopener">postify-official.github.io/wyl-passenger-privacy-policy/</a>.</p>
+        <p>We update this page when our practices change and show the date at the top. For material changes, such as adding a new service provider or a new way your data is shared, we also tell you in the app before the change starts. The current version is always at <a href="https://postify-official.github.io/wyl-privacy-policy/" target="_blank" rel="noopener">postify-official.github.io/wyl-privacy-policy/</a>.</p>
       </section>
 
       <section class="card" id="s16">
@@ -278,7 +294,7 @@
       </section>
     </main>
     <footer>
-      <p>Package <b>com.ride_hailing.passenger</b> · © 2026 Framride (Rehman Nawaz)<br>Grevlingvegen 12, 2030 Nannestad, Norway · <a href="mailto:framride1@gmail.com">framride1@gmail.com</a><br><a href="https://postify-official.github.io/wyl-passenger-account-deletion/">Account deletion</a></p>
+      <p>Package <b>com.ride_hailing.passenger</b> · © 2026 Framride (Rehman Nawaz)<br>Grevlingvegen 12, 2030 Nannestad, Norway · <a href="mailto:framride1@gmail.com">framride1@gmail.com</a><br><a href="https://postify-official.github.io/Wyl_delete_account/">Account deletion</a></p>
     </footer>
   </body>
 </html>
